@@ -1,8 +1,5 @@
 
 ---
-layout: default
-title: TAF Assessment Templates
----
 
 # TAF Assessment Templates
 
