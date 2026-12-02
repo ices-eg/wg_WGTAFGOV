@@ -1,19 +1,2 @@
-├── index.md
-│   ├── getting-started.md
-│   │
-│   ├── methods/
-│   │   ├── sam.md
-│   │   ├── ss3.md
-│   │   ├── spict.md
-│   │   ├── sms.md
-│   │   ├── flsam.md
-│   │   ├── f2.md
-│   │   └── category3.md
-│   │
-│   ├── workflows/
-│   │   ├── input-data.md
-│   │   ├── running-assessments.md
-│   │   ├── diagnostics.md
-│   │   └── reproducibility.md
-│   │
-│   └── troubleshooting.md
+
+
