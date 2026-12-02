@@ -10,12 +10,12 @@ TAF templates for different stock assessment methods.
 
 ## Assessment methods
 
-- [SAM](methods/sam.md)
-- [SS3](methods/ss3.md)
-- [SPiCT](methods/spict.md)
-- [SMS](methods/sms.md)
-- [FLSAM](methods/flsam.md)
-- [Fsquared](methods/fsquared.md)
-- [Category 3](methods/category3.md)
-- [Category 5](methods/category5.md)
-- [a4a](methods/a4a.md)
+- [SAM](methods/sam.html)
+- [SS3](methods/ss3.html)
+- [SPiCT](methods/spict.html)
+- [SMS](methods/sms.html)
+- [FLSAM](methods/flsam.html)
+- [Fsquared](methods/fsquared.html)
+- [Category 3](methods/category3.html)
+- [Category 5](methods/category5.html)
+- [a4a](methods/a4a.html)
